@@ -1,0 +1,17 @@
+# ArcKit Core Lab Docker Compose
+# Placeholder - ArcKit Core labs run on host, no Docker services required.
+# This file exists for compatibility with training-factory lab-repo-spec.
+
+version: "3.8"
+
+services:
+  # No services for ArcKit Core - all commands run on host
+  # This service is a no-op placeholder
+  placeholder:
+    image: alpine:3.20
+    command: ["echo", "ArcKit Core runs on host - no Docker services needed"]
+    profiles: ["placeholder"]
+    deploy:
+      resources:
+        limits:
+          memory: 10M

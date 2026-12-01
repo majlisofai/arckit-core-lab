@@ -1,0 +1,17 @@
+# ArcKit Core Lab Smoke Checks
+# One check per line: <name> :: <shell command>
+# A check passes when the command exits 0.
+# Blank lines and # comments are ignored.
+
+# Generator
+generator batch :: python3 -m generator --seed 42 --mode batch --count 10 --output-dir /tmp/smoke-check
+generator eval :: python3 -m generator --seed 42 --mode eval --count 100 --output-dir /tmp/smoke-check
+
+# Python dependencies
+python deps :: python3 -c "import click, yaml, jinja2, faker, pandas, pyarrow, pytest, rich, tqdm"
+
+# Project structure
+make help :: make help >/dev/null 2>&1
+
+# Traceability (requires AI assistant - skipped in CI)
+# traceability :: /arckit:traceability --full

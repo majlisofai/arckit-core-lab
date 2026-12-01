@@ -1,0 +1,47 @@
+# Training Factory exports
+pptx/
+pptx-*/
+html/
+html-*/
+packages/
+*.pptx
+*.pdf
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Generated data
+data/
+
+# Project artifacts (created by labs)
+projects/
+research/
+docs/
+okf-bundle/
+overlay-scaffold/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
